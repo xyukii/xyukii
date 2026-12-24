@@ -6,7 +6,7 @@
 
 Turning ideas into clean web products, visual systems, and practical financial tools.
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40yukii__sanctuary-1E1E2E?style=for-the-badge&logo=instagram&logoColor=F38BA8)](https://instagram.com/yukii_sanctuary)
+[![Instagram](https://img.shields.io/badge/Instagram-%40yukiicinapelit-1E1E2E?style=for-the-badge&logo=instagram&logoColor=F38BA8)](https://instagram.com/yukiicinapelit)
 [![XY Capital](https://img.shields.io/badge/XY%20Capital-xycapital.ct.ws-1E1E2E?style=for-the-badge&logo=googlechrome&logoColor=89B4FA)](https://xycapital.ct.ws/)
 [![Saweria](https://img.shields.io/badge/Support-Saweria-1E1E2E?style=for-the-badge&logo=buymeacoffee&logoColor=F9E2AF)](https://saweria.co/yukiii)
 
@@ -23,9 +23,9 @@ Turning ideas into clean web products, visual systems, and practical financial t
 
 ---
 
-### Featured Project
+### Published Projects
 
-| Project | What It Does | Link |
+| Project | What It Does | Live Link |
 | :--- | :--- | :--- |
 | **XY Capital** | Passive investing framework & interactive calculators (50-20-20-10 global ETF allocation, rebalancing, UCITS vs. US tax-drag) | [xycapital.ct.ws](https://xycapital.ct.ws/) · [@xycapital.id](https://instagram.com/xycapital.id) |
 
