@@ -25,9 +25,26 @@ Turning ideas into clean web products, visual systems, and practical financial t
 
 ### Published Projects
 
-| Project | What It Does | Live Link |
+#### Web, Desktop & Finance
+| Project | Description | Link |
 | :--- | :--- | :--- |
-| **XY Capital** | Passive investing framework & interactive calculators (50-20-20-10 global ETF allocation, rebalancing, UCITS vs. US tax-drag) | [xycapital.ct.ws](https://xycapital.ct.ws/) · [@xycapital.id](https://instagram.com/xycapital.id) |
+| **XY Capital** | Passive investing framework & interactive calculators (50-20-20-10 global ETF allocation, rebalancing, UCITS vs. US tax-drag). | [xycapital.ct.ws](https://xycapital.ct.ws/) · [@xycapital.id](https://instagram.com/xycapital.id) |
+| **XYContext** | Calm, local-first Manifest V3 New Tab dashboard designed for university, work, and self-learning. | [GitHub](https://github.com/xyukii/xycontext) |
+| **FinceptFreeTerminal** | Free, open-source (AGPL-3.0) community fork of FinceptTerminal — native C++20/Qt6 financial terminal with free & BYOK data/AI sources. | [GitHub](https://github.com/xyukii/FinceptFreeTerminal) |
+| **Desktop TV** | Native Electron-based Windows app that turns a PC into a dark-themed Android TV–style home theater with a built-in phone web remote. | [GitHub](https://github.com/xyukii/desktop-tv) |
+| **Windows Shutdown Timer** | Lightweight Windows utility to schedule automatic PC shutdowns for overnight downloads, renders, and long tasks. | [GitHub](https://github.com/xyukii/windows-shutdown-timer) |
+
+#### WordPress Plugins
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **WP Plugin Limiter** | Restricts plugin installation in WordPress admin by hiding the *Add New Plugin* control on managed sites. | [GitHub](https://github.com/xyukii/wp-plugin-limiter) |
+| **Threshold** | Open, community-driven WordPress plugin built for collaborative extension and customization. | [GitHub](https://github.com/xyukii/Threshold-wordpress-plugin) |
+
+#### Games
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **The Dusk Boundary Line** | Narrative-driven indie game exploring burnout, emotional boundaries, and the weight of adult office life. | [GitHub](https://github.com/xyukii/thedusk-boundaryline-game) |
+| **Tic Tac Toe 5x5** | Classic Tic Tac Toe expanded to a 5×5 board for Windows, built in C# with no extra runtime setup needed. | [GitHub](https://github.com/xyukii/TICTACTOE) |
 
 ---
 
